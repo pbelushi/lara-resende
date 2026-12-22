@@ -15,9 +15,9 @@ init:
   d_peso_gdp: 0.25
   gdp_index: 99.0
 inflation:
-  lambda_inertia: 0.34202498289532995
-  beta_fx: 0.2995910948118123
-  beta_fx_down: 0.07686328540583562
+  lambda_inertia: 0.3419587483315188
+  beta_fx: 0.29951846923706876
+  beta_fx_down: 0.0768689289187982
   passthrough_weights:
   - 0.3
   - 0.25
@@ -32,11 +32,11 @@ inflation:
   money_demand_semi: 0.6
   sd_shock: 0.004
 credibility:
-  c0: 2.761241578349238
+  c0: 2.758987252998664
   c_pb: 0.35
   c_res: 0.25
   c_rate: 0.6
-  c_embi: 0.5828974452418024
+  c_embi: 0.5827753182326955
   c_peso_debt: 4.0
   target_path_start: 0.12
   target_decay: 0.8
@@ -62,11 +62,11 @@ credibility:
     'on': true
 activity:
   rho_y: 0.85
-  rho_fiscal: 0.9654081357874301
-  alpha_wage: 0.1570743634983965
+  rho_fiscal: 0.9654263499874955
+  alpha_wage: 0.1576114484648941
   alpha_rate: 0.1
-  alpha_rer: 0.035814357627712394
-  alpha_conf: 0.016474897234604734
+  alpha_rer: 0.03578705971270615
+  alpha_conf: 0.01646262696455066
   alpha_crowd: 0.25
   potential_growth_annual: 0.02
   capex_potential_drag: 0.1
@@ -75,7 +75,7 @@ activity:
   alpha_high_infl: 0.01
   sd_shock: 0.003
 external:
-  tb_base: 0.3383132073108217
+  tb_base: 0.33865868855981174
   tb_rer: 1.3
   tb_gap: 6.0
   tb_energy_trend: 0.012
@@ -126,14 +126,14 @@ exchange:
   q_break: -0.15
   break_adj: 0.5
 country_risk:
-  e0: 6.6543657223423125
+  e0: 6.654204025198646
   e_debt: 1.2
   e_debt_peso: 0.6
   e_res: 0.18
   e_pb: 0.12
   e_infl: 0.25
   e_leg: 0.35
-  kappa: 0.2465370215898208
+  kappa: 0.2483034013369708
   debt_rer_weight: 0.4
   events:
     21: 0.45
@@ -141,7 +141,7 @@ country_risk:
   event_vulnerability: 0.08
   sd_shock: 0.05
 fiscal:
-  revenue_base: 0.16694149765393035
+  revenue_base: 0.16694178890445302
   pais_tax: 0.006
   revenue_gap: 0.15
   olivera_tanzi: 0.03
@@ -242,7 +242,7 @@ popularity:
   p_infl: 1.5
   p_income: 0.8
 income:
-  theta_index: 0.7219946050168041
+  theta_index: 0.7218977351921866
   sawtooth: 0.5
   rw_rer: 0.4
   benefit_lag: 1.5
@@ -258,14 +258,14 @@ income:
     pensions: 0.1
     transfers: 0.28
   poor_wage_elast: 1.5
-  poor_activity_elast: 1.8101261106512072
+  poor_activity_elast: 1.8101448716421311
   pension_initial_liquefaction: 0.7
   payroll_wage_share: 0.6
   public_emp_share_mean: 0.18
   public_emp_share_poor: 0.08
 poverty:
-  sigma: 0.43150265636284957
-  zeta_rer: 0.03948406127691012
+  sigma: 0.4316358493840205
+  zeta_rer: 0.039489062071316965
   eta_reg: 0.5
   rho_line: 0.7
   sd_shock: 0.0

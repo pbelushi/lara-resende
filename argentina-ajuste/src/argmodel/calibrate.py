@@ -46,7 +46,7 @@ FREE = {  # caminho: (min, max)
 PRIOR_WEIGHT = 0.6
 REL_POINTS = range(0, 25, 3)   # dez/23, mar/24, ..., dez/25 (trimestral)
 
-EMBI_POINTS = {0: 1907, 6: 1450, 12: 640, 19: 730, 20: 829, 21: 1222, 22: 657, 24: 570}
+EMBI_POINTS = {0: 1906, 6: 1467, 12: 627, 19: 730, 20: 829, 21: 1222, 22: 657, 24: 570}
 
 
 def _get(p, path):

@@ -15,9 +15,9 @@ init:
   d_peso_gdp: 0.25
   gdp_index: 99.0
 inflation:
-  lambda_inertia: 0.3600986878181932
-  beta_fx: 0.27603089701147254
-  beta_fx_down: 0.08007348719025854
+  lambda_inertia: 0.3600649978093611
+  beta_fx: 0.2759588466718774
+  beta_fx_down: 0.08007998434030143
   passthrough_weights:
   - 0.3
   - 0.25
@@ -32,11 +32,11 @@ inflation:
   money_demand_semi: 0.6
   sd_shock: 0.004
 credibility:
-  c0: 2.520353494830867
+  c0: 2.518463917912678
   c_pb: 0.35
   c_res: 0.25
   c_rate: 0.6
-  c_embi: 0.5764176699769226
+  c_embi: 0.5762137772054727
   c_peso_debt: 4.0
   target_path_start: 0.12
   target_decay: 0.8
@@ -50,13 +50,22 @@ credibility:
   flight_slope: 0.5
   pt_slope: 0.6
   rate_prem_slope: 0.01
+  dinamica:
+    true: false
+    periodo: 3
+    tol_frac: 0.5
+    tol_min: 0.005
+    g_min: -4.0
+    b_up: 0.0105
+    b_dn: 0.0266
+    b_f: 0.025
 activity:
   rho_y: 0.85
-  rho_fiscal: 0.9649508848730762
-  alpha_wage: 0.16775420365684487
+  rho_fiscal: 0.964967635864125
+  alpha_wage: 0.16827436807622775
   alpha_rate: 0.1
-  alpha_rer: 0.03546607245146363
-  alpha_conf: 0.01673364715622357
+  alpha_rer: 0.03543979403968395
+  alpha_conf: 0.01672126618512475
   alpha_crowd: 0.25
   potential_growth_annual: 0.02
   capex_potential_drag: 0.1
@@ -65,7 +74,7 @@ activity:
   alpha_high_infl: 0.01
   sd_shock: 0.003
 external:
-  tb_base: 0.27054547195899437
+  tb_base: 0.2708425768878374
   tb_rer: 1.3
   tb_gap: 6.0
   tb_energy_trend: 0.012
@@ -116,14 +125,14 @@ exchange:
   q_break: -0.15
   break_adj: 0.5
 country_risk:
-  e0: 6.660426019952764
+  e0: 6.6602250223625035
   e_debt: 1.2
   e_debt_peso: 0.6
   e_res: 0.18
   e_pb: 0.12
   e_infl: 0.25
   e_leg: 0.35
-  kappa: 0.25066941530911446
+  kappa: 0.2524278568089807
   debt_rer_weight: 0.4
   events:
     21: 0.45
@@ -131,7 +140,7 @@ country_risk:
   event_vulnerability: 0.08
   sd_shock: 0.05
 fiscal:
-  revenue_base: 0.16662801806412764
+  revenue_base: 0.16662915476444654
   pais_tax: 0.006
   revenue_gap: 0.15
   olivera_tanzi: 0.03
@@ -232,7 +241,7 @@ popularity:
   p_infl: 1.5
   p_income: 0.8
 income:
-  theta_index: 0.7128589914455521
+  theta_index: 0.7127748471036673
   sawtooth: 0.5
   rw_rer: 0.4
   benefit_lag: 1.5
@@ -248,14 +257,14 @@ income:
     pensions: 0.1
     transfers: 0.28
   poor_wage_elast: 1.5
-  poor_activity_elast: 1.8022964987085917
+  poor_activity_elast: 1.802315609790439
   pension_initial_liquefaction: 0.7
   payroll_wage_share: 0.6
   public_emp_share_mean: 0.18
   public_emp_share_poor: 0.08
 poverty:
-  sigma: 0.4295005135481603
-  zeta_rer: 0.034335399711414256
+  sigma: 0.4296290195912724
+  zeta_rer: 0.03434022836445844
   eta_reg: 0.5
   rho_line: 0.7
   sd_shock: 0.0
