@@ -1,0 +1,142 @@
+[central] ajuste dentro das tolerâncias: 7/8
+           bloco  ponto  modelo  observado  erro  dentro
+inflação dez/dez   2024  117.63      117.8 -0.17    True
+inflação dez/dez   2025   29.25       31.5 -2.25    True
+       PIB anual   2024   -0.78       -1.7  0.92    True
+       PIB anual   2025    5.01        4.4  0.61    True
+         pobreza 2024H1   53.73       52.9  0.83    True
+         pobreza 2024H2   36.13       38.1 -1.97    True
+         pobreza 2025H1   31.77       31.6  0.17    True
+         pobreza 2025H2   30.31       28.2  2.11   False
+[simetrica] ajuste dentro das tolerâncias: 7/8
+           bloco  ponto  modelo  observado  erro  dentro
+inflação dez/dez   2024  117.64      117.8 -0.16    True
+inflação dez/dez   2025   29.24       31.5 -2.26    True
+       PIB anual   2024   -0.78       -1.7  0.92    True
+       PIB anual   2025    5.01        4.4  0.61    True
+         pobreza 2024H1   53.73       52.9  0.83    True
+         pobreza 2024H2   36.13       38.1 -1.97    True
+         pobreza 2025H1   31.77       31.6  0.17    True
+         pobreza 2025H2   30.31       28.2  2.11   False
+[metade] ajuste dentro das tolerâncias: 6/8
+           bloco  ponto  modelo  observado  erro  dentro
+inflação dez/dez   2024  117.35      117.8 -0.45    True
+inflação dez/dez   2025   29.11       31.5 -2.39    True
+       PIB anual   2024   -0.77       -1.7  0.93    True
+       PIB anual   2025    5.01        4.4  0.61    True
+         pobreza 2024H1   53.69       52.9  0.79    True
+         pobreza 2024H2   36.07       38.1 -2.03   False
+         pobreza 2025H1   31.75       31.6  0.15    True
+         pobreza 2025H2   30.32       28.2  2.12   False
+[dobro] ajuste dentro das tolerâncias: 8/8
+           bloco  ponto  modelo  observado  erro  dentro
+inflação dez/dez   2024  118.41      117.8  0.61    True
+inflação dez/dez   2025   29.63       31.5 -1.87    True
+       PIB anual   2024   -0.86       -1.7  0.84    True
+       PIB anual   2025    5.02        4.4  0.62    True
+         pobreza 2024H1   53.83       52.9  0.93    True
+         pobreza 2024H2   36.41       38.1 -1.69    True
+         pobreza 2025H1   31.82       31.6  0.22    True
+         pobreza 2025H2   30.17       28.2  1.97    True
+                      cenario  infl_2025_p50_v1  infl_2025_p50_v2  pobreza_2025S2_p50_v1  pobreza_2025S2_p50_v2  d_pobreza_2025S2_v1  d_pobreza_2025S2_v2  renda_media_2025_p50_v1  renda_media_2025_p50_v2  rank_pobreza_v1  rank_pobreza_v2
+DEV- JUROS+ BMULT PRIV+ SWAP+              22.3              22.9                   26.6                   26.5                 -3.7                 -3.8                     98.3                     98.2              1.0              1.0
+DEV- JUROS+ BMULT PRIV- SWAP+              22.6              23.1                   26.6                   26.7                 -3.7                 -3.6                     98.2                     98.2              2.0              2.0
+DEV- JUROS+ BMULT PRIV+ SWAP-              22.9              23.5                   26.8                   26.9                 -3.5                 -3.4                     98.0                     98.0              3.0              3.0
+DEV- JUROS+ BMULT PRIV- SWAP-              22.8              23.5                   27.0                   27.0                 -3.3                 -3.2                     98.0                     98.0              4.0              4.0
+DEV- JUROS- BMULT PRIV+ SWAP+              29.3              29.6                   27.4                   27.3                 -2.9                 -3.0                     97.6                     97.7              6.0              5.0
+DEV- JUROS- BMULT PRIV- SWAP+              29.3              29.6                   27.4                   27.3                 -2.9                 -3.0                     97.6                     97.7              5.0              6.0
+DEV- JUROS- BMULT PRIV+ SWAP-              29.6              29.9                   27.6                   27.5                 -2.7                 -2.8                     97.4                     97.4              7.0              7.0
+DEV- JUROS- BMULT PRIV- SWAP-              29.2              29.6                   27.7                   27.6                 -2.6                 -2.7                     97.4                     97.5              8.0              8.0
+ DEV- JUROS+ MOTO PRIV+ SWAP+              22.2              22.3                   29.1                   29.1                 -1.2                 -1.2                     97.8                     97.8              9.0              9.0
+ DEV- JUROS+ MOTO PRIV- SWAP+              22.4              22.6                   29.2                   29.2                 -1.1                 -1.1                     97.7                     97.7             10.0             10.0
+ DEV- JUROS+ MOTO PRIV+ SWAP-              22.9              23.1                   29.4                   29.5                 -0.9                 -0.8                     97.5                     97.5             11.0             11.0
+ DEV- JUROS+ MOTO PRIV- SWAP-              22.6              23.1                   29.6                   29.7                 -0.7                 -0.6                     97.5                     97.5             12.0             12.0
+ DEV- JUROS- MOTO PRIV+ SWAP+              28.8              28.9                   30.1                   30.0                 -0.2                 -0.3                     97.0                     97.1             13.0             13.0
+ DEV- JUROS- MOTO PRIV- SWAP+              28.9              28.9                   30.1                   30.1                 -0.2                 -0.2                     97.0                     97.0             14.0             14.0
+ DEV- JUROS- MOTO PRIV+ SWAP-              29.2              29.4                   30.3                   30.3                  0.0                  0.0                     96.8                     96.8             16.0             15.0
+ DEV- JUROS- MOTO PRIV- SWAP-              28.8              29.1                   30.4                   30.4                  0.1                  0.1                     96.9                     96.9             18.0             16.0
+DEV+ JUROS+ BMULT PRIV+ SWAP+              29.2              32.7                   30.1                   30.8                 -0.2                  0.5                     95.1                     94.9             15.0             17.0
+DEV+ JUROS+ BMULT PRIV- SWAP+              29.8              33.2                   30.4                   31.1                  0.1                  0.8                     95.0                     94.7             17.0             18.0
+DEV+ JUROS+ BMULT PRIV+ SWAP-              30.5              34.3                   30.5                   31.1                  0.2                  0.9                     94.7                     94.5             19.0             19.0
+DEV+ JUROS+ BMULT PRIV- SWAP-              30.4              34.1                   30.6                   31.3                  0.3                  1.0                     94.8                     94.6             20.0             20.0
+ DEV+ JUROS+ MOTO PRIV+ SWAP+              25.7              28.2                   32.3                   32.9                  2.1                  2.6                     95.1                     94.9             21.0             21.0
+ DEV+ JUROS+ MOTO PRIV- SWAP+              26.0              28.5                   32.5                   33.2                  2.2                  2.9                     95.0                     94.8             22.0             22.0
+ DEV+ JUROS+ MOTO PRIV+ SWAP-              26.7              29.6                   32.6                   33.3                  2.3                  3.0                     94.7                     94.6             23.0             23.0
+ DEV+ JUROS+ MOTO PRIV- SWAP-              26.7              29.2                   32.8                   33.4                  2.5                  3.1                     94.8                     94.6             24.0             24.0
+DEV+ JUROS- BMULT PRIV+ SWAP+             168.8             167.8                   34.6                   34.7                  4.3                  4.4                     90.5                     90.6             25.0             25.0
+DEV+ JUROS- BMULT PRIV- SWAP-             168.0             166.6                   34.6                   34.7                  4.3                  4.4                     90.4                     90.6             26.0             26.0
+DEV+ JUROS- BMULT PRIV+ SWAP-             170.9             169.8                   34.9                   34.8                  4.6                  4.6                     90.3                     90.4             28.0             27.0
+DEV+ JUROS- BMULT PRIV- SWAP+             169.7             168.5                   34.8                   34.9                  4.5                  4.6                     90.3                     90.4             27.0             28.0
+ DEV- JUROS- GRAD PRIV+ SWAP+              37.7              38.4                   36.3                   36.0                  6.0                  5.7                     98.1                     98.2             29.0             29.0
+ DEV- JUROS- GRAD PRIV+ SWAP-              38.6              39.0                   36.6                   36.2                  6.3                  5.9                     97.8                     98.0             37.0             30.0
+ DEV- JUROS- GRAD PRIV- SWAP+              38.3              39.1                   36.5                   36.3                  6.2                  6.0                     98.0                     98.1             33.0             31.0
+ DEV- JUROS- GRAD PRIV- SWAP-              38.5              38.8                   36.8                   36.3                  6.5                  6.1                     97.9                     98.1             39.0             32.0
+ DEV- JUROS+ GRAD PRIV+ SWAP+              31.7              32.4                   36.3                   36.4                  6.0                  6.1                     98.2                     98.1             32.0             33.0
+ DEV+ JUROS- MOTO PRIV+ SWAP+             143.1             143.0                   36.3                   36.4                  6.0                  6.1                     91.0                     91.0             30.0             34.0
+ DEV+ JUROS- MOTO PRIV- SWAP-             140.6             140.3                   36.3                   36.5                  6.0                  6.2                     91.0                     91.1             31.0             35.0
+ DEV- JUROS+ GRAD PRIV+ SWAP-              32.4              32.9                   36.8                   36.7                  6.5                  6.4                     97.9                     97.9             38.0             36.0
+ DEV- JUROS+ GRAD PRIV- SWAP+              32.2              33.0                   36.6                   36.7                  6.3                  6.4                     98.1                     98.0             36.0             37.0
+ DEV+ JUROS- MOTO PRIV- SWAP+             141.8             142.0                   36.5                   36.7                  6.2                  6.4                     90.9                     91.0             34.0             38.0
+ DEV+ JUROS- MOTO PRIV+ SWAP-             143.8             143.5                   36.5                   36.7                  6.2                  6.4                     90.9                     91.0             35.0             39.0
+ DEV- JUROS+ GRAD PRIV- SWAP-              32.3              32.7                   36.9                   36.7                  6.6                  6.4                     98.0                     98.0             40.0             40.0
+ DEV+ JUROS+ GRAD PRIV+ SWAP+              44.1              54.5                   40.7                   42.2                 10.4                 11.9                     95.1                     94.5             41.0             41.0
+ DEV+ JUROS+ GRAD PRIV+ SWAP-              45.8              56.0                   41.4                   42.4                 11.1                 12.1                     94.7                     94.3             44.0             42.0
+ DEV+ JUROS+ GRAD PRIV- SWAP+              43.9              55.2                   40.9                   42.4                 10.6                 12.1                     95.1                     94.4             42.0             43.0
+ DEV+ JUROS+ GRAD PRIV- SWAP-              45.6              56.4                   41.3                   42.5                 11.0                 12.2                     94.8                     94.3             43.0             44.0
+ DEV+ JUROS- GRAD PRIV+ SWAP+             309.4             297.8                   55.4                   55.1                 25.1                 24.8                     85.2                     85.5             45.0             45.0
+ DEV+ JUROS- GRAD PRIV- SWAP-             318.6             297.1                   56.5                   55.3                 26.2                 25.0                     84.9                     85.6             48.0             46.0
+ DEV+ JUROS- GRAD PRIV+ SWAP-             315.8             296.9                   56.0                   55.3                 25.7                 25.0                     84.9                     85.6             47.0             47.0
+ DEV+ JUROS- GRAD PRIV- SWAP+             309.3             301.3                   55.9                   55.8                 25.7                 25.5                     85.2                     85.4             46.0             48.0
+                      cenario  mes  lam_fx  lam_rate  lam_f  cred_x  cred_i  inflacao_mensal_p50
+           Referência (Milei)    3   0.644     0.750  0.702   0.811   0.811               11.390
+           Referência (Milei)    6   0.537     0.750  0.694   0.860   0.904                4.987
+           Referência (Milei)   12   0.542     0.750  0.761   0.885   0.948                2.346
+           Referência (Milei)   18   0.551     0.750  0.835   0.912   0.959                2.336
+           Referência (Milei)   24   0.563     0.750  0.919   0.934   0.968                2.594
+               BMULT + Juros+    3   0.644     0.722  0.697   0.877   0.877               12.515
+               BMULT + Juros+    6   0.537     0.694  0.687   0.912   0.935                5.893
+               BMULT + Juros+   12   0.530     0.670  0.754   0.926   0.960                2.587
+               BMULT + Juros+   18   0.533     0.682  0.830   0.940   0.965                1.747
+               BMULT + Juros+   24   0.535     0.692  0.912   0.953   0.974                1.920
+       BMULT + Juros+ + Troca    3   0.644     0.723  0.697   0.879   0.879               12.492
+       BMULT + Juros+ + Troca    6   0.537     0.694  0.686   0.908   0.931                5.879
+       BMULT + Juros+ + Troca   12   0.531     0.674  0.752   0.929   0.961                2.518
+       BMULT + Juros+ + Troca   18   0.535     0.686  0.827   0.948   0.970                1.656
+       BMULT + Juros+ + Troca   24   0.539     0.698  0.912   0.961   0.979                1.954
+Câmbio comp. + Juros+ + BMULT    3   0.752     0.682  0.692   0.862   0.862               20.118
+Câmbio comp. + Juros+ + BMULT    6   0.759     0.575  0.668   0.921   0.898               13.013
+Câmbio comp. + Juros+ + BMULT   12   0.779     0.369  0.723   0.967   0.898                4.486
+Câmbio comp. + Juros+ + BMULT   18   0.794     0.318  0.799   0.980   0.887                2.420
+Câmbio comp. + Juros+ + BMULT   24   0.809     0.321  0.887   0.988   0.921                1.808
+                      Gradual    3   0.644     0.750  0.671   0.726   0.726               11.489
+                      Gradual    6   0.537     0.750  0.605   0.712   0.791                5.378
+                      Gradual   12   0.522     0.750  0.518   0.650   0.822                2.786
+                      Gradual   18   0.506     0.750  0.430   0.601   0.804                2.874
+                      Gradual   24   0.522     0.750  0.367   0.687   0.849                2.828
+          Motosserra + Juros+    3   0.644     0.726  0.701   0.884   0.884               11.931
+          Motosserra + Juros+    6   0.537     0.705  0.695   0.917   0.939                5.370
+          Motosserra + Juros+   12   0.541     0.698  0.762   0.930   0.963                2.285
+          Motosserra + Juros+   18   0.546     0.711  0.837   0.946   0.971                1.751
+          Motosserra + Juros+   24   0.549     0.722  0.918   0.958   0.978                1.931
+combinacao      BMULT  BMULT + Juros+  BMULT + Juros+ + Troca  Câmbio comp. + Juros+  Câmbio comp. + Juros+ + BMULT  Juros+ (só)
+lambda_inicial                                                                                                                  
+0.000            0.00            0.00                    0.00                   0.00                           0.00         0.00
+0.125            0.00            0.00                    0.00                   0.00                           0.00         0.00
+0.250            0.00            0.00                    0.00                   0.00                           0.00         0.00
+0.375            0.00            0.00                    0.00                   0.00                           0.00         0.00
+0.500            0.01            0.06                    0.08                   0.00                           0.00         0.32
+0.625            0.54            0.82                    0.87                   0.00                           0.00         0.65
+0.750            0.44            0.91                    0.90                   0.00                           0.02         0.80
+0.875            0.35            0.90                    0.90                   0.04                           0.09         0.76
+1.000            0.32            0.93                    0.93                   0.20                           0.31         0.82
+combinacao      BMULT  BMULT + Juros+  BMULT + Juros+ + Troca  Câmbio comp. + Juros+  Câmbio comp. + Juros+ + BMULT  Juros+ (só)
+lambda_inicial                                                                                                                  
+0.000            0.00            0.00                    0.00                   0.00                           0.00         0.00
+0.125            0.00            0.00                    0.00                   0.00                           0.00         0.00
+0.250            0.00            0.00                    0.00                   0.00                           0.00         0.00
+0.375            0.00            0.00                    0.00                   0.00                           0.00         0.01
+0.500            0.02            0.22                    0.30                   0.00                           0.00         0.55
+0.625            0.53            0.88                    0.92                   0.00                           0.00         0.73
+0.750            0.45            0.92                    0.93                   0.02                           0.03         0.83
+0.875            0.36            0.95                    0.90                   0.08                           0.11         1.00
+1.000            0.30            0.91                    0.90                   0.20                           0.29         0.80
