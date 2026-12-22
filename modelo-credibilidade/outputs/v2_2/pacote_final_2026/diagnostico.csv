@@ -1,0 +1,10 @@
+grupo,pacote,p_banda,falha_inflacao_explosiva,falha_divida_inclinacao,falha_divida_nivel,falha_inflacao,falha_reservas,primario_2027,primario_2030,divida_2030T4,inflacao_final
+"baixa, regra central","final (R$ 120,6 bi; 0,82% do PIB)",0.004,0.298,0.551,0.142,0.005,0.0,0.109,0.713,97.186,5.731
+"baixa, regra central","final, gatilhos só em 2027",0.001,0.325,0.571,0.101,0.002,0.0,0.102,0.458,98.074,6.264
+"baixa, regra central","LC 239 sozinha (R$ 50,6 bi)",0.0,0.365,0.555,0.079,0.0,0.0,-0.297,0.21,99.665,7.029
+hostil,"final (R$ 120,6 bi; 0,82% do PIB)",0.006,0.587,0.344,0.057,0.006,0.0,0.063,0.219,101.756,15.449
+hostil,"final, gatilhos só em 2027",0.002,0.626,0.319,0.051,0.002,0.0,0.06,-0.034,102.606,16.641
+hostil,"LC 239 sozinha (R$ 50,6 bi)",0.0,0.671,0.283,0.046,0.0,0.0,-0.336,-0.301,104.402,18.299
+"hostil, θ = 0,32","final (R$ 120,6 bi; 0,82% do PIB)",0.003,0.0,0.853,0.141,0.003,0.0,0.063,0.549,99.518,4.493
+"hostil, θ = 0,32","final, gatilhos só em 2027",0.001,0.001,0.91,0.088,0.0,0.0,0.06,0.298,100.341,4.767
+"hostil, θ = 0,32","LC 239 sozinha (R$ 50,6 bi)",0.001,0.003,0.936,0.06,0.0,0.0,-0.336,0.05,102.014,5.118

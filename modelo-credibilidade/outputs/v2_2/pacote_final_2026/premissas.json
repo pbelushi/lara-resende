@@ -1,0 +1,32 @@
+{
+ "PIB27": 14640.0,
+ "lc239": {
+  "beneficios": 35.05,
+  "custeio": 9.33,
+  "investimento": 6.220000000000001
+ },
+ "ec143_itens_proposta_corrigida": {
+  "custeio": 13.98,
+  "investimento": 4.920000000000001,
+  "emendas": 5.7,
+  "transferencias": 21.9,
+  "verbas_teto": 15.0
+ },
+ "central": {
+  "lc": 50.6,
+  "ec": 60.0,
+  "pl": 10.0
+ },
+ "piso": {
+  "lc": 45.1,
+  "ec": 60.0,
+  "pl": 10.0
+ },
+ "teto": {
+  "lc": 56.1,
+  "ec": 70.0,
+  "pl": 22.0
+ },
+ "N": 1000,
+ "semente": 42
+}

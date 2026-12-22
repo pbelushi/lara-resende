@@ -1,0 +1,33 @@
+grupo,especificacao,pacote,p_banda,p_teto,atividade_ate_2030,divida_t0,divida_2030T4
+"baixa, regra central",P2,"final (R$ 120,6 bi; 0,82% do PIB)",0.004,0.008,-0.377,82.93,97.186
+"baixa, regra central",P2,"final, piso (R$ 115,1 bi)",0.004,0.008,-0.373,82.93,97.379
+"baixa, regra central",P2,"final, teto (R$ 148,1 bi)",0.009,0.017,-0.417,82.93,96.192
+"baixa, regra central",P2,"final, gatilhos só em 2027",0.001,0.003,-0.137,82.93,98.074
+"baixa, regra central",P2,"LC 239 sozinha (R$ 50,6 bi)",0.0,0.0,-0.017,82.93,99.665
+"baixa, regra central",P2,sem ajuste (S),0.0,0.0,0.0,82.93,101.593
+"baixa, regra central, salto +0,8",P2,"final (R$ 120,6 bi; 0,82% do PIB)",0.007,0.011,0.342,82.93,95.35
+hostil,P2,"final (R$ 120,6 bi; 0,82% do PIB)",0.006,0.011,-0.542,82.93,101.756
+hostil,P2,"final, piso (R$ 115,1 bi)",0.005,0.009,-0.532,82.93,101.979
+hostil,P2,"final, teto (R$ 148,1 bi)",0.008,0.016,-0.611,82.93,100.671
+hostil,P2,"final, gatilhos só em 2027",0.002,0.004,-0.193,82.93,102.606
+hostil,P2,"LC 239 sozinha (R$ 50,6 bi)",0.0,0.0,-0.069,82.93,104.402
+hostil,P2,sem ajuste (S),0.0,0.0,0.0,82.93,106.521
+"hostil, θ = 0,32",P2,"final (R$ 120,6 bi; 0,82% do PIB)",0.003,0.005,-0.563,82.93,99.518
+"hostil, θ = 0,32",P2,"final, gatilhos só em 2027",0.001,0.001,-0.21,82.93,100.341
+"hostil, θ = 0,32",P2,"LC 239 sozinha (R$ 50,6 bi)",0.001,0.001,-0.082,82.93,102.014
+"baixa, regra central",P1,"final (R$ 120,6 bi; 0,82% do PIB)",0.008,0.01,-0.263,82.93,96.323
+"baixa, regra central",P1,"final, piso (R$ 115,1 bi)",0.007,0.009,-0.262,82.93,96.524
+"baixa, regra central",P1,"final, teto (R$ 148,1 bi)",0.016,0.021,-0.285,82.93,95.31
+"baixa, regra central",P1,"final, gatilhos só em 2027",0.003,0.003,-0.027,82.93,97.186
+"baixa, regra central",P1,"LC 239 sozinha (R$ 50,6 bi)",0.0,0.0,0.019,82.93,98.833
+"baixa, regra central",P1,sem ajuste (S),0.0,0.0,0.0,82.93,100.753
+"baixa, regra central, salto +0,8",P1,"final (R$ 120,6 bi; 0,82% do PIB)",0.01,0.011,0.398,82.93,94.277
+hostil,P1,"final (R$ 120,6 bi; 0,82% do PIB)",0.009,0.014,-0.344,82.93,100.362
+hostil,P1,"final, piso (R$ 115,1 bi)",0.007,0.01,-0.341,82.93,100.575
+hostil,P1,"final, teto (R$ 148,1 bi)",0.015,0.022,-0.375,82.93,99.266
+hostil,P1,"final, gatilhos só em 2027",0.002,0.004,-0.005,82.93,101.197
+hostil,P1,"LC 239 sozinha (R$ 50,6 bi)",0.0,0.0,0.002,82.93,103.135
+hostil,P1,sem ajuste (S),0.0,0.0,0.0,82.93,105.299
+"hostil, θ = 0,32",P1,"final (R$ 120,6 bi; 0,82% do PIB)",0.005,0.007,-0.468,82.93,98.324
+"hostil, θ = 0,32",P1,"final, gatilhos só em 2027",0.001,0.001,-0.12,82.93,99.185
+"hostil, θ = 0,32",P1,"LC 239 sozinha (R$ 50,6 bi)",0.0,0.0,-0.054,82.93,100.915
